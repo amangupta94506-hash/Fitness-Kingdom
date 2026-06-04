@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Kingdom | Gym Management Platform</title>
+  <meta name="description" content="Fitness Kingdom is a futuristic premium gym management website for memberships, workouts, payments, attendance, analytics, and transformation tracking.">
+  <meta name="theme-color" content="#050506">
+  <link rel="icon" href="assets/fitness-kingdom-logo.jpeg" type="image/jpeg">
+  <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <img src="assets/fitness-kingdom-logo.jpeg" alt="">
+    <span>Loading the Kingdom</span>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Fitness Kingdom home">
+      <img src="assets/fitness-kingdom-logo.jpeg" alt="Fitness Kingdom logo">
+      <span>Fitness Kingdom</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#member">Member Panel</a>
+      <a href="#admin">Admin Panel</a>
+      <a href="#analytics">Analytics</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="mode-toggle" type="button" aria-label="Toggle dark and light mode">&#9680;</button>
+  </header>
+
+  <main>
+    <section class="hero shell" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Futuristic Gym Technology Platform</p>
+        <h1>FITNESS KINGDOM</h1>
+        <h2>India's Next-Generation Fitness &amp; Gym Management Platform</h2>
+        <p>Transform your body, track your progress, manage memberships, and experience fitness with cutting-edge technology.</p>
+        <div class="actions">
+          <a class="btn primary" href="#contact" id="joinNowButton">Join Now</a>
+          <a class="btn ghost" href="#member">Member Login</a>
+          <a class="btn steel" href="#admin">Admin Login</a>
+        </div>
+        <div class="owner-strip">
+          <span>Owner</span>
+          <strong>AMAN VAISHY</strong>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="light-ring"></div>
+        <img class="main-logo" src="assets/fitness-kingdom-logo.jpeg" alt="Fitness Kingdom logo">
+      </div>
+      <div class="hero-stats reveal">
+        <article><strong data-count="1850">0</strong><span>Active Members</span></article>
+        <article><strong data-count="86200">0</strong><span>Total Workouts</span></article>
+        <article><strong data-count="1240">0</strong><span>Membership Renewals</span></article>
+        <article><strong data-count="640">0</strong><span>Fitness Transformations</span></article>
+      </div>
+    </section>
+
+    <section class="about shell section" id="about">
+      <div class="section-head reveal">
+        <span>Welcome</span>
+        <h2>Welcome to Fitness Kingdom</h2>
+      </div>
+      <div class="about-grid">
+        <p class="lead reveal">Fitness Kingdom is a premium fitness center designed to help members achieve their health and fitness goals through expert guidance, modern equipment, personalized workout plans, and advanced digital management systems.</p>
+        <div class="mission-card glass reveal">
+          <img src="assets/fitness-kingdom-logo.jpeg" alt="Fitness Kingdom emblem">
+          <div>
+            <h3>Build Strength. Rule Your Kingdom.</h3>
+            <p>Luxury gym branding meets enterprise-grade member management, payments, attendance, workouts, diet, trainer mapping, and analytics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services shell section" id="services">
+      <div class="section-head reveal">
+        <span>Services</span>
+        <h2>Elite Fitness Programs</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span>01</span><h3>Strength Training</h3><p>Progressive lifting plans with performance tracking.</p></article>
+        <article class="service-card reveal"><span>02</span><h3>Weight Loss Programs</h3><p>Goal-based plans, metrics, and accountability.</p></article>
+        <article class="service-card reveal"><span>03</span><h3>Muscle Building</h3><p>Hypertrophy routines and structured coaching.</p></article>
+        <article class="service-card reveal"><span>04</span><h3>Personal Training</h3><p>Trainer assignment, schedules, and feedback.</p></article>
+        <article class="service-card reveal"><span>05</span><h3>Cardio Fitness</h3><p>Endurance programs with weekly milestones.</p></article>
+        <article class="service-card reveal"><span>06</span><h3>Diet Planning</h3><p>Nutrition charts, calories, and meal tracking.</p></article>
+        <article class="service-card reveal"><span>07</span><h3>Body Transformation</h3><p>Transformation journeys with photo history.</p></article>
+        <article class="service-card reveal"><span>08</span><h3>Progress Tracking</h3><p>Analytics for weight, body measurements, and goals.</p></article>
+      </div>
+    </section>
+
+    <section class="panel-section shell section" id="member">
+      <div class="section-head reveal">
+        <span>Member Panel</span>
+        <h2>Secure Member Login System</h2>
+      </div>
+      <div class="panel-grid">
+        <div class="login-card glass reveal">
+          <h3>Member Access</h3>
+          <label>Username<input id="memberUsername" value="FK-1024"></label>
+          <label>Password<input id="memberPassword" type="password" value="password"></label>
+          <button class="btn primary" type="button" id="memberLoginButton">Secure Login</button>
+          <p class="form-status" id="memberLoginStatus" aria-live="polite">Demo login ready. Use FK-1024 and password.</p>
+          <p>Members can update weight, body measurements, and progress photos. Core profile data stays protected.</p>
+        </div>
+        <div class="member-dashboard glass reveal">
+          <div class="dashboard-top">
+            <div>
+              <span>Member Dashboard</span>
+              <h3>Aman Elite Member</h3>
+            </div>
+            <b class="status active">Active</b>
+          </div>
+          <div class="member-layout">
+            <aside>
+              <img src="assets/fitness-kingdom-logo.jpeg" alt="Member profile emblem">
+              <strong>Membership ID: FK-1024</strong>
+              <span>Joining Date: 04 Jun 2026</span>
+              <span>Plan: Kingdom Premium</span>
+              <span>Renewal: 04 Jul 2026</span>
+            </aside>
+            <div class="member-cards">
+              <article><h4>Progress Analytics</h4><div class="progress-line"><span style="width: 76%"></span></div><p>Weight tracking, measurements, milestones, and progress photos.</p></article>
+              <article><h4>Payments</h4><p>UPI, debit card, credit card, net banking, wallets, receipt downloads, and due fees.</p></article>
+              <article><h4>Restrictions</h4><p>Name, joining date, membership type, and core profile data are admin-controlled.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="admin shell section" id="admin">
+      <div class="section-head reveal">
+        <span>Admin Panel</span>
+        <h2>Enterprise Gym Command Center</h2>
+      </div>
+      <div class="admin-grid">
+        <div class="admin-sidebar glass reveal">
+          <img src="assets/fitness-kingdom-logo.jpeg" alt="Fitness Kingdom logo">
+          <button class="active" type="button">Member Management</button>
+          <button type="button">Subscription Plans</button>
+          <button type="button">Payment Reports</button>
+          <button type="button">Attendance</button>
+          <button type="button">Workout &amp; Diet</button>
+          <button type="button">Security Logs</button>
+        </div>
+        <div class="admin-main glass reveal">
+          <div class="toolbar">
+            <input placeholder="Search by name, phone, or membership ID">
+            <button class="btn steel" type="button">Export Excel</button>
+            <button class="btn ghost" type="button">Export PDF</button>
+          </div>
+          <div class="feature-matrix">
+            <article><h4>Member Management</h4><p>Create, edit, delete, upload photos, manage memberships, reset passwords.</p></article>
+            <article><h4>Subscription Management</h4><p>Monthly, quarterly, half-yearly, yearly, upgrades, downgrades, expiry tracking.</p></article>
+            <article><h4>Payment Management</h4><p>Mark paid or unpaid, generate receipts, view all payments, and export reports.</p></article>
+            <article><h4>Attendance Management</h4><p>QR Code check-in, QR Code check-out, attendance history, daily reports, monthly reports.</p></article>
+            <article><h4>Workout Management</h4><p>Assign weekly and monthly plans with exercise library and tracking.</p></article>
+            <article><h4>Diet Management</h4><p>Diet plans, meal tracking, calories, and nutrition charts.</p></article>
+            <article><h4>Trainer Management</h4><p>Trainer profiles, assignments, schedules, and member-trainer mapping.</p></article>
+            <article><h4>Notifications</h4><p>Expiry alerts, fee reminders, workout notifications, diet reminders, offers.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="security shell section">
+      <div class="security-grid">
+        <div class="security-card glass reveal">
+          <span>Member Security</span>
+          <h3>Secure Login + JWT</h3>
+          <p>Password encryption, forgot password, session protection, and controlled member permissions.</p>
+        </div>
+        <div class="security-card glass reveal">
+          <span>Admin Security</span>
+          <h3>2FA + OTP + RBAC</h3>
+          <p>Two-factor authentication, role-based access control, activity logs, and session monitoring.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="analytics shell section" id="analytics">
+      <div class="section-head reveal">
+        <span>Analytics</span>
+        <h2>Revenue &amp; Member Intelligence</h2>
+      </div>
+      <div class="analytics-grid">
+        <article class="metric-card reveal"><span>Monthly Collection</span><strong>&#8377;4.8L</strong></article>
+        <article class="metric-card reveal"><span>Yearly Collection</span><strong>&#8377;52L</strong></article>
+        <article class="metric-card reveal"><span>Today's Collection</span><strong>&#8377;18K</strong></article>
+        <article class="metric-card reveal"><span>Pending Fees</span><strong>&#8377;76K</strong></article>
+        <article class="metric-card reveal"><span>Total Members</span><strong>1,850</strong></article>
+        <article class="metric-card reveal"><span>Expiring Memberships</span><strong>42</strong></article>
+      </div>
+      <div class="chart-grid">
+        <div class="chart-card glass reveal">
+          <h3>Monthly Revenue Graph</h3>
+          <canvas id="revenueChart" width="600" height="260" aria-label="Animated monthly revenue graph"></canvas>
+        </div>
+        <div class="chart-card glass reveal">
+          <h3>Member Growth Chart</h3>
+          <canvas id="memberChart" width="600" height="260" aria-label="Animated member growth chart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section class="plans shell section" id="plans">
+      <div class="section-head reveal">
+        <span>Membership Management</span>
+        <h2>Plans Built for Every Level</h2>
+      </div>
+      <div class="plans-grid">
+        <article class="plan reveal"><h3>Starter Plan</h3><strong>Monthly</strong><p>Basic gym access and member dashboard.</p></article>
+        <article class="plan reveal"><h3>Pro Plan</h3><strong>Quarterly</strong><p>Progress tracking, workout plans, reminders.</p></article>
+        <article class="plan reveal"><h3>Elite Plan</h3><strong>Half-Yearly</strong><p>Trainer support, diet management, analytics.</p></article>
+        <article class="plan featured reveal"><h3>Kingdom Premium Plan</h3><strong>Yearly</strong><p>Full transformation suite, priority coaching, renewal automation.</p></article>
+      </div>
+      <div class="automation-strip reveal">
+        <span>Auto Expiry Tracking</span>
+        <span>Renewal Reminders</span>
+        <span>Upgrade Membership</span>
+        <span>Downgrade Membership</span>
+      </div>
+    </section>
+
+    <section class="advanced shell section">
+      <div class="section-head reveal">
+        <span>Advanced Features</span>
+        <h2>Mobile App Ready Architecture</h2>
+      </div>
+      <div class="advanced-grid">
+        <article class="glass reveal"><h3>AI Fitness Assistant</h3><p>Smart guidance for workouts, reminders, and member support.</p></article>
+        <article class="glass reveal"><h3>Voice Commands</h3><p>Future-ready commands for dashboards, search, and quick actions.</p></article>
+        <article class="glass reveal"><h3>Real-Time Notifications</h3><p>Alerts for payments, renewals, workouts, diet, and offers.</p></article>
+        <article class="glass reveal"><h3>PWA + Cloud Backup</h3><p>Fast loading performance, offline readiness, and backup-friendly structure.</p></article>
+      </div>
+    </section>
+
+    <section class="tech shell section" id="technology">
+      <div class="section-head reveal">
+        <span>Technology Stack</span>
+        <h2>Enterprise-Ready Architecture</h2>
+      </div>
+      <div class="tech-grid">
+        <article class="glass reveal"><span>Frontend</span><h3>React.js + Tailwind CSS</h3></article>
+        <article class="glass reveal"><span>Backend</span><h3>Node.js + Express.js</h3></article>
+        <article class="glass reveal"><span>Database</span><h3>PostgreSQL</h3></article>
+        <article class="glass reveal"><span>Authentication</span><h3>JWT + 2FA</h3></article>
+        <article class="glass reveal"><span>Payments</span><h3>Razorpay Integration</h3></article>
+        <article class="glass reveal"><span>Cloud</span><h3>AWS / Hostinger</h3></article>
+      </div>
+    </section>
+
+    <section class="contact shell section" id="contact">
+      <div class="section-head reveal">
+        <span>Contact</span>
+        <h2>Join Fitness Kingdom</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card glass reveal">
+          <h3>Owner: AMAN VAISHY</h3>
+          <a class="contact-btn" href="tel:+910000000000">Call Button</a>
+          <a class="contact-btn red" href="https://wa.me/" target="_blank" rel="noreferrer">WhatsApp Button</a>
+          <div class="map">Google Maps Integration</div>
+        </div>
+        <form class="email-form glass reveal" id="leadForm">
+          <label>Name<input name="name" placeholder="Your name" required></label>
+          <label>Email<input name="email" type="email" placeholder="Your email" required></label>
+          <label>Phone<input name="phone" placeholder="Your phone" required></label>
+          <label>Message<textarea name="message" rows="5" placeholder="Tell us your fitness goal" required></textarea></label>
+          <button class="btn primary" type="submit">Send Email</button>
+          <p class="form-status" id="leadStatus" aria-live="polite">Lead form stores enquiries locally for demo use.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/fitness-kingdom-logo.jpeg" alt="Fitness Kingdom logo">
+    <h2>FITNESS KINGDOM</h2>
+    <p>"Build Strength. Rule Your Kingdom."</p>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#member">Member Login</a>
+      <a href="#admin">Admin Login</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms &amp; Conditions</a>
+    </nav>
+    <div class="socials">
+      <a href="#" aria-label="Facebook">f</a>
+      <a href="#" aria-label="Instagram">ig</a>
+      <a href="#" aria-label="LinkedIn">in</a>
+      <a href="#" aria-label="YouTube">yt</a>
+    </div>
+    <small>&copy; 2026 Fitness Kingdom. Enterprise gym management platform concept.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
